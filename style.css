@@ -1,0 +1,25 @@
+header{
+    background-color: #f311c2;
+    color: rgb(245, 11, 186);
+    text-align: center;
+    max-width: 880px;
+    margin: 0 auto;
+    padding: 16px;
+}
+
+main{ 
+    background-color: #c617dd;
+    color: rgb(224, 65, 245);
+    text-align: center;
+    max-width: 880px;
+    margin: 0 auto;
+    padding: 16px;
+}
+
+img{ 
+    width: 80px;
+    height:80px;
+    .artigo-autor{ 
+        font-weight: bold;
+        
+}
